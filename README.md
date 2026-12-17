@@ -1,8 +1,14 @@
-# React + Vite
+# Hydra VR Experience
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Futuristic landing page for Hydra VR — a studio that designs, builds and launches virtual reality worlds.
 
-Currently, two official plugins are available:
+- Pure HTML, CSS and JavaScript in a single `index.html` (no build step, no React)
+- Animated gradients, custom cursor, preloader, interactive starfield, scroll-driven animations
+- Responsive layout with a full-screen mobile menu
+- Respects `prefers-reduced-motion`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Run locally
+Open `index.html` in any modern browser.
+
+## Credits
+Original landing design by Zine E. Falouti.
